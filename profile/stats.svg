@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">&#30333;&#38544;Hakuin&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 180, Total Commits  : 2334, Total PRs: 28, Total Issues: 77, Contributed to (last year): 26</desc>
+        <desc id="descId">Total Stars Earned: 180, Total Commits  : 2339, Total PRs: 28, Total Issues: 77, Contributed to (last year): 26</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 87.32362218855062;
+        stroke-dashoffset: 87.29487947894242;
       }
     }
   
